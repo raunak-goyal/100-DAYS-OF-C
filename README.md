@@ -117,6 +117,7 @@ A structured 100-day journey to master C programming from basics to advanced con
 | [0150-evaluate-reverse-polish-notation](https://github.com/raunak-goyal/100-DAYS-OF-C/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0224-basic-calculator](https://github.com/raunak-goyal/100-DAYS-OF-C/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/raunak-goyal/100-DAYS-OF-C/tree/master/0227-basic-calculator-ii) |
+| [0007-reverse-integer](https://github.com/raunak-goyal/100-DAYS-OF-C/tree/master/0007-reverse-integer) |
 ## Simulation
 |  |
 | ------- |
